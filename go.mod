@@ -3,7 +3,7 @@ module github.com/KubeHeal/openshift-cluster-health-mcp
 go 1.25.0
 
 require (
-	github.com/modelcontextprotocol/go-sdk v1.8.0
+	github.com/modelcontextprotocol/go-sdk v1.9.0
 	github.com/stretchr/testify v1.12.1
 	k8s.io/api v0.33.7
 	k8s.io/apimachinery v0.33.7
